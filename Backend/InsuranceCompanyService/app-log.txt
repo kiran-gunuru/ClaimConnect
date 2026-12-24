@@ -1,0 +1,150 @@
+2026-12-24T19:15:40.187+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : Starting InsuranceCompanyServiceApplication using Java 21.0.13.1 with PID 33596 (D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\InsuranceCompanyService\target\classes started by Gunuru Devi chandu in D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\InsuranceCompanyService)
+2026-12-24T19:15:40.198+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T19:15:40.265+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-24T19:15:40.267+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=InsuranceCompanyService, profiles=[default], label=null, version=ef3e9f7b0cb2d913553e3030409bf4d2dcb9ebe1, state=
+2026-12-24T19:15:40.270+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-24T19:15:40.271+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-24T19:15:41.784+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T19:15:41.994+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 196 ms. Found 1 JPA repository interface.
+2026-12-24T19:15:42.434+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=68fe1eb3-5263-362c-8d68-e8f1f77904e6
+2026-12-24T19:15:43.040+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2003 (http)
+2026-12-24T19:15:43.056+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T19:15:43.056+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-24T19:15:43.134+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T19:15:43.134+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2863 ms
+2026-12-24T19:15:43.295+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T19:15:43.364+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-12-24T19:15:43.402+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T19:15:43.813+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T19:15:43.855+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T19:15:44.214+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2bf12a2a
+2026-12-24T19:15:44.216+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T19:15:44.272+05:30  WARN 33596 --- [InsuranceCompanyService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-24T19:15:44.294+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24T19:15:45.094+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T19:15:45.284+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T19:15:45.590+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-24T19:15:46.240+05:30  WARN 33596 --- [InsuranceCompanyService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-24T19:15:46.267+05:30  WARN 33596 --- [InsuranceCompanyService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-24T19:15:46.346+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:15:46.411+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:15:46.437+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PATIENTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:15:46.501+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-24T19:15:46.502+05:30  WARN 33596 --- [InsuranceCompanyService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-24T19:15:47.119+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-24T19:15:47.155+05:30  WARN 33596 --- [InsuranceCompanyService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-24T19:15:47.184+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-24T19:15:47.209+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-24T19:15:47.212+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:15:47.220+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-24T19:15:47.221+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-24T19:15:47.221+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-24T19:15:47.221+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-24T19:15:47.222+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-24T19:15:47.222+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-24T19:15:47.222+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-24T19:15:47.460+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-24T19:15:47.462+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-24T19:15:47.464+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-24T19:15:47.465+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1798119947465 with initial instances count: 3
+2026-12-24T19:15:47.469+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application INSURANCECOMPANYSERVICE with eureka with status UP
+2026-12-24T19:15:47.470+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1798119947470, current=UP, previous=STARTING]
+2026-12-24T19:15:47.471+05:30  INFO 33596 --- [InsuranceCompanyService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_INSURANCECOMPANYSERVICE/chandu:InsuranceCompanyService:2003: registering service...
+2026-12-24T19:15:47.492+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2003 (http) with context path '/'
+2026-12-24T19:15:47.494+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2003
+2026-12-24T19:15:47.507+05:30  INFO 33596 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : Started InsuranceCompanyServiceApplication in 8.429 seconds (process running for 9.217)
+2026-12-24T19:15:47.516+05:30  INFO 33596 --- [InsuranceCompanyService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_INSURANCECOMPANYSERVICE/chandu:InsuranceCompanyService:2003 - registration status: 204
+2026-12-24T19:20:47.259+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:25:47.286+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:30:47.305+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:35:47.327+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:40:47.344+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:45:47.358+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:50:47.371+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:55:47.384+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T20:00:47.400+05:30  INFO 33596 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:19:28.260+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : Starting InsuranceCompanyServiceApplication using Java 21.0.13.1 with PID 32024 (D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\InsuranceCompanyService\target\classes started by Gunuru Devi chandu in D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\InsuranceCompanyService)
+2026-12-24T22:19:28.271+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T22:19:28.344+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-24T22:19:28.344+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=InsuranceCompanyService, profiles=[default], label=null, version=ef3e9f7b0cb2d913553e3030409bf4d2dcb9ebe1, state=
+2026-12-24T22:19:28.346+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-24T22:19:28.347+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-24T22:19:29.522+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T22:19:29.685+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 148 ms. Found 1 JPA repository interface.
+2026-12-24T22:19:30.021+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=68fe1eb3-5263-362c-8d68-e8f1f77904e6
+2026-12-24T22:19:30.581+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2003 (http)
+2026-12-24T22:19:30.599+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T22:19:30.599+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-24T22:19:30.675+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T22:19:30.676+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2328 ms
+2026-12-24T22:19:30.835+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T22:19:30.911+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-12-24T22:19:30.953+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T22:19:31.257+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T22:19:31.295+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T22:19:31.677+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@16c3c38c
+2026-12-24T22:19:31.679+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T22:19:31.737+05:30  WARN 32024 --- [InsuranceCompanyService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-24T22:19:31.763+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24T22:19:32.684+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T22:19:32.730+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T22:19:32.966+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-24T22:19:33.669+05:30  WARN 32024 --- [InsuranceCompanyService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-24T22:19:33.699+05:30  WARN 32024 --- [InsuranceCompanyService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-24T22:19:34.721+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:34.809+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:34.871+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:34.897+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'PATIENTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:34.965+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-24T22:19:34.966+05:30  WARN 32024 --- [InsuranceCompanyService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-24T22:19:36.578+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:36.614+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-24T22:19:36.648+05:30  WARN 32024 --- [InsuranceCompanyService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-24T22:19:36.682+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-24T22:19:36.710+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-24T22:19:36.715+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:19:36.726+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-24T22:19:36.726+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-24T22:19:36.726+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-24T22:19:36.727+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-24T22:19:36.727+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-24T22:19:36.727+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-24T22:19:36.727+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-24T22:19:36.962+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-24T22:19:36.964+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-24T22:19:36.967+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-24T22:19:36.968+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1798130976968 with initial instances count: 3
+2026-12-24T22:19:36.973+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application INSURANCECOMPANYSERVICE with eureka with status UP
+2026-12-24T22:19:36.974+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1798130976974, current=UP, previous=STARTING]
+2026-12-24T22:19:36.977+05:30  INFO 32024 --- [InsuranceCompanyService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_INSURANCECOMPANYSERVICE/localhost:InsuranceCompanyService:2003: registering service...
+2026-12-24T22:19:37.001+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2003 (http) with context path '/'
+2026-12-24T22:19:37.002+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2003
+2026-12-24T22:19:37.028+05:30  INFO 32024 --- [InsuranceCompanyService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_INSURANCECOMPANYSERVICE/localhost:InsuranceCompanyService:2003 - registration status: 204
+2026-12-24T22:19:38.007+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:38.022+05:30  INFO 32024 --- [InsuranceCompanyService] [restartedMain] c.i.InsuranceCompanyServiceApplication   : Started InsuranceCompanyServiceApplication in 12.97 seconds (process running for 13.88)
+2026-12-24T22:20:22.968+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T22:20:22.968+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T22:20:22.972+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-24T22:20:23.073+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-1] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance companies
+2026-12-24T22:21:19.541+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-2] c.i.service.InsuranceCompanyServiceImpl  : Registering insurance company: shiva chandu life insurences
+2026-12-24T22:21:44.572+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-4] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance company with id: 1
+2026-12-24T22:21:44.649+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-6] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance company with id: 1
+2026-12-24T22:22:01.908+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-8] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance company with id: 1
+2026-12-24T22:22:06.792+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-5] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance company with id: 1
+2026-12-24T22:24:36.740+05:30  INFO 32024 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:24:58.549+05:30  INFO 32024 --- [InsuranceCompanyService] [http-nio-2003-exec-2] c.i.service.InsuranceCompanyServiceImpl  : Fetching insurance companies
+2026-12-24T22:29:36.754+05:30  INFO 32024 --- [InsuranceCompanyService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

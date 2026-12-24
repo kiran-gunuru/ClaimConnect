@@ -1,0 +1,258 @@
+2026-12-24T19:16:18.706+05:30  INFO 16552 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Starting PatientServiceApplication using Java 21.0.13.1 with PID 16552 (D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\PatientService\target\classes started by Gunuru Devi chandu in D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\PatientService)
+2026-12-24T19:16:18.715+05:30  INFO 16552 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T19:16:18.786+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-24T19:16:18.787+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=PatientService, profiles=[default], label=null, version=ef3e9f7b0cb2d913553e3030409bf4d2dcb9ebe1, state=
+2026-12-24T19:16:18.791+05:30  INFO 16552 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-24T19:16:18.792+05:30  INFO 16552 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-24T19:16:20.691+05:30  INFO 16552 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T19:16:20.847+05:30  INFO 16552 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 143 ms. Found 1 JPA repository interface.
+2026-12-24T19:16:21.193+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=93383320-d3a3-3ee9-b540-14794b99df73
+2026-12-24T19:16:21.805+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2002 (http)
+2026-12-24T19:16:21.821+05:30  INFO 16552 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T19:16:21.822+05:30  INFO 16552 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-24T19:16:21.917+05:30  INFO 16552 --- [PatientService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T19:16:21.917+05:30  INFO 16552 --- [PatientService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3124 ms
+2026-12-24T19:16:22.085+05:30  INFO 16552 --- [PatientService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T19:16:22.149+05:30  INFO 16552 --- [PatientService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-12-24T19:16:22.207+05:30  INFO 16552 --- [PatientService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T19:16:22.526+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T19:16:22.561+05:30  INFO 16552 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T19:16:22.953+05:30  INFO 16552 --- [PatientService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43668052
+2026-12-24T19:16:22.955+05:30  INFO 16552 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T19:16:23.006+05:30  WARN 16552 --- [PatientService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-24T19:16:23.028+05:30  INFO 16552 --- [PatientService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24T19:16:24.152+05:30  INFO 16552 --- [PatientService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T19:16:24.424+05:30  INFO 16552 --- [PatientService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T19:16:24.907+05:30  WARN 16552 --- [PatientService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-24T19:16:24.934+05:30  WARN 16552 --- [PatientService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-24T19:16:25.962+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T19:16:26.106+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:16:26.181+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:16:26.201+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'INSURANCECOMPANYSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T19:16:26.269+05:30  INFO 16552 --- [PatientService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-24T19:16:26.269+05:30  WARN 16552 --- [PatientService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-24T19:16:27.869+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T19:16:27.907+05:30  INFO 16552 --- [PatientService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-24T19:16:27.954+05:30  WARN 16552 --- [PatientService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-24T19:16:27.989+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-24T19:16:28.017+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-24T19:16:28.023+05:30  INFO 16552 --- [PatientService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-24T19:16:28.034+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-24T19:16:28.035+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-24T19:16:28.285+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-24T19:16:28.288+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-24T19:16:28.290+05:30  INFO 16552 --- [PatientService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-24T19:16:28.292+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1798119988292 with initial instances count: 4
+2026-12-24T19:16:28.296+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PATIENTSERVICE with eureka with status UP
+2026-12-24T19:16:28.297+05:30  INFO 16552 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1798119988297, current=UP, previous=STARTING]
+2026-12-24T19:16:28.335+05:30  INFO 16552 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/localhost:PatientService:2002: registering service...
+2026-12-24T19:16:28.356+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2002 (http) with context path '/'
+2026-12-24T19:16:28.357+05:30  INFO 16552 --- [PatientService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2002
+2026-12-24T19:16:28.376+05:30  INFO 16552 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/localhost:PatientService:2002 - registration status: 204
+2026-12-24T19:16:29.377+05:30  INFO 16552 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T19:16:29.393+05:30  INFO 16552 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Started PatientServiceApplication in 15.29 seconds (process running for 17.045)
+2026-12-24T19:21:28.073+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:26:28.092+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:31:28.108+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:36:28.135+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:41:28.164+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:46:28.176+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:51:28.203+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T19:56:28.224+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T20:01:28.243+05:30  INFO 16552 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:19:44.801+05:30  INFO 39840 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Starting PatientServiceApplication using Java 21.0.13.1 with PID 39840 (D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\PatientService\target\classes started by Gunuru Devi chandu in D:\FLM\Claim Connect\Claim_Connect_Fullstack_React\Backend\PatientService)
+2026-12-24T22:19:44.814+05:30  INFO 39840 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-24T22:19:44.877+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:1234
+2026-12-24T22:19:44.877+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=PatientService, profiles=[default], label=null, version=ef3e9f7b0cb2d913553e3030409bf4d2dcb9ebe1, state=
+2026-12-24T22:19:44.879+05:30  INFO 39840 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-24T22:19:44.880+05:30  INFO 39840 --- [PatientService] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-24T22:19:45.776+05:30  INFO 39840 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-24T22:19:45.930+05:30  INFO 39840 --- [PatientService] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 141 ms. Found 1 JPA repository interface.
+2026-12-24T22:19:46.285+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=93383320-d3a3-3ee9-b540-14794b99df73
+2026-12-24T22:19:46.845+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 2002 (http)
+2026-12-24T22:19:46.865+05:30  INFO 39840 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-24T22:19:46.866+05:30  INFO 39840 --- [PatientService] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-24T22:19:46.947+05:30  INFO 39840 --- [PatientService] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-24T22:19:46.948+05:30  INFO 39840 --- [PatientService] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2067 ms
+2026-12-24T22:19:47.114+05:30  INFO 39840 --- [PatientService] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-24T22:19:47.207+05:30  INFO 39840 --- [PatientService] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.5.Final
+2026-12-24T22:19:47.249+05:30  INFO 39840 --- [PatientService] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-24T22:19:47.587+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-24T22:19:47.624+05:30  INFO 39840 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-24T22:19:48.013+05:30  INFO 39840 --- [PatientService] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@a9ad4af
+2026-12-24T22:19:48.016+05:30  INFO 39840 --- [PatientService] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-24T22:19:48.076+05:30  WARN 39840 --- [PatientService] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-24T22:19:48.097+05:30  INFO 39840 --- [PatientService] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.45
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-24T22:19:48.935+05:30  INFO 39840 --- [PatientService] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-24T22:19:48.989+05:30  INFO 39840 --- [PatientService] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-24T22:19:49.482+05:30  WARN 39840 --- [PatientService] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-24T22:19:49.512+05:30  WARN 39840 --- [PatientService] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-12-24T22:19:50.532+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:50.614+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'CLAIMREQUESTSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:50.681+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'HOSPITALSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:50.700+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'INSURANCECOMPANYSERVICE' URL not provided. Will try picking an instance via load-balancing.
+2026-12-24T22:19:50.773+05:30  INFO 39840 --- [PatientService] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-12-24T22:19:50.774+05:30  WARN 39840 --- [PatientService] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-24T22:19:52.402+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:52.437+05:30  INFO 39840 --- [PatientService] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-12-24T22:19:52.470+05:30  WARN 39840 --- [PatientService] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-12-24T22:19:52.504+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-12-24T22:19:52.541+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-12-24T22:19:52.545+05:30  INFO 39840 --- [PatientService] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:19:52.559+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-12-24T22:19:52.559+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-12-24T22:19:52.559+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-12-24T22:19:52.559+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-12-24T22:19:52.560+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-12-24T22:19:52.560+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-12-24T22:19:52.560+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-12-24T22:19:52.793+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-12-24T22:19:52.795+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-12-24T22:19:52.798+05:30  INFO 39840 --- [PatientService] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-12-24T22:19:52.800+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1798130992799 with initial instances count: 3
+2026-12-24T22:19:52.803+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PATIENTSERVICE with eureka with status UP
+2026-12-24T22:19:52.803+05:30  INFO 39840 --- [PatientService] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1798130992803, current=UP, previous=STARTING]
+2026-12-24T22:19:52.805+05:30  INFO 39840 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/localhost:PatientService:2002: registering service...
+2026-12-24T22:19:52.827+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 2002 (http) with context path '/'
+2026-12-24T22:19:52.829+05:30  INFO 39840 --- [PatientService] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 2002
+2026-12-24T22:19:52.851+05:30  INFO 39840 --- [PatientService] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PATIENTSERVICE/localhost:PatientService:2002 - registration status: 204
+2026-12-24T22:19:53.841+05:30  INFO 39840 --- [PatientService] [restartedMain] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+2026-12-24T22:19:53.853+05:30  INFO 39840 --- [PatientService] [restartedMain] com.patient.PatientServiceApplication    : Started PatientServiceApplication in 12.059 seconds (process running for 12.85)
+2026-12-24T22:24:52.565+05:30  INFO 39840 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-12-24T22:25:25.152+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-24T22:25:25.153+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-24T22:25:25.158+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-12-24T22:25:25.299+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-1] com.patient.service.PatientServiceImpl   : Registering patient: prince
+2026-12-24T22:25:47.946+05:30 ERROR 39840 --- [PatientService] [http-nio-2002-exec-2] c.p.exception.GlobalExceptionHandler     : Exception: 
+
+org.springframework.security.authentication.BadCredentialsException: Bad credentials
+	at org.springframework.security.authentication.dao.DaoAuthenticationProvider.additionalAuthenticationChecks(DaoAuthenticationProvider.java:93) ~[spring-security-core-6.4.2.jar:6.4.2]
+	at org.springframework.security.authentication.dao.AbstractUserDetailsAuthenticationProvider.authenticate(AbstractUserDetailsAuthenticationProvider.java:147) ~[spring-security-core-6.4.2.jar:6.4.2]
+	at org.springframework.security.authentication.ProviderManager.authenticate(ProviderManager.java:182) ~[spring-security-core-6.4.2.jar:6.4.2]
+	at com.patient.controller.PatientController.authenticateAndGetToken(PatientController.java:64) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:257) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.34.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.34.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at com.patient.filter.JwtAuthFilter.doFilterInternal(JwtAuthFilter.java:49) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.2.jar:6.2.2]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-24T22:25:47.968+05:30  WARN 39840 --- [PatientService] [http-nio-2002-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+2026-12-24T22:25:56.884+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-4] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-24T22:25:57.018+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-6] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-24T22:25:59.476+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-3] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-24T22:25:59.481+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-7] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-24T22:25:59.795+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-8] com.patient.service.PatientServiceImpl   : Fetching claims by patient id: 1
+2026-12-24T22:26:02.128+05:30  INFO 39840 --- [PatientService] [http-nio-2002-exec-9] com.patient.service.PatientServiceImpl   : Fetching patient with id: 1
+2026-12-24T22:29:52.575+05:30  INFO 39840 --- [PatientService] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
